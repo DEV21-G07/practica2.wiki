@@ -3,8 +3,7 @@
 - **Robot fuerte**: Estos son los robots que tienen 10 vidas, así que son muy difíciles para matar, y es mejor guardar tus balas para otra cosas como el spawner. La mejor idea es intentar de evitar (o huir de) estos robots. El material de su cuerpo es más negro, se ve más como una capa de protección.
 - **Spawner**: Esto no es un enemigo directo, pero va poniendo robots en el mundo cada x segundos. Los segundos dependen de cuanto ha avanzado el jugador. El spawner puede ser destruido, el primer spawner tiene 3 vidas. Pero cuanto más avanza el jugador, más vidas tendrá el spawner. Así que no es una idea inteligente usar las balas de arma todo el tiempo.
 
-## El juego
-
+## Los objetos especiales
 El jugador tiene que recorrer unas salas y recoger algunas cosas. Esas cosas pueden ser:
 - **Tarjetas**: Son tarjetas de entrada, se usa para abrir las puertas para seguir avanzando a las próximas salas y espacios del nivel.
 - **Chips**: Son los chips que tiene que colectar el jugador para ganar el juego, es la misión del jugador colectarlos todos porque contienen información importante sobre la fábrica de robots.
@@ -12,6 +11,7 @@ El jugador tiene que recorrer unas salas y recoger algunas cosas. Esas cosas pue
 
 Es muy importante recorrer con mucha atención todos los espacios y salas, porque hay tarjetas, chips y munición en todos lados. Si por ejemplo el jugador pierde un chip, tendrá que regresar para buscarlo.
 
+## Los niveles
 ### Sala 1
 El jugador empieza en un espacio justo antes de la sala de inicio. Cuando abre la puerta y entra la sala, a su izquierda hay un robot spawner. Cuando camina un poco más, a su derecha hay otro espacio con un robot más fuerte que los robots del spawner. También hay una puerta que va a la próxima sala, pero el jugador no podrá entrar si no ha encontrado la tarjeta de entrada. La tarjeta se encuentra atrás la puerta en el espacio con el robot más fuerte. En ese espacio también hay un chip.
 
