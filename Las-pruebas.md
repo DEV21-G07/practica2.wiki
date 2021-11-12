@@ -15,13 +15,13 @@ Es muy importante recorrer con mucha atención todos los espacios y salas, porqu
 ### Sala 1
 El jugador empieza en un espacio justo antes de la sala de inicio. Cuando abre la puerta y entra la sala, a su izquierda hay un robot spawner. Cuando camina un poco más, a su derecha hay otro espacio con un robot más fuerte que los robots del spawner. También hay una puerta que va a la próxima sala, pero el jugador no podrá entrar si no ha encontrado la tarjeta de entrada. La tarjeta se encuentra atrás la puerta en el espacio con el robot más fuerte. En ese espacio también hay un chip.
 
-## Sala 2
+### Sala 2
 Después de recoger la tarjeta en la sala anterior, el jugador puede entrar a un pasillo que termina en un espacio más grande. Hay munición en el pasillo y la sala, además hay un chip en el pasillo que está un poco escondido por la pared derecha. En la sala, a la izquierda, hay otra vez un robot más fuerte vigilando la tarjeta de entrada. 
 
 Ahora el juego se vuelve un poco más complicado. El jugador podría pensar que esa tarjeta es para la puerta que ha visto cuando entro en la sala (justo frente al jugador). Pero no es así, el jugador tiene que irse al espacio que esta a la derecha cuando entras la sala, pero con cuidado porque ahí hay un spawner de robots también. Ahí hay otro espacio con una puerta, detrás de esa puerta hay otra tarjeta de entrada y otro chip.
 
-## Pasillo
+### Pasillo
 Después de abrir la puerta principal de la sala 2, entrarás en un pasillo donde está caminando un robot fuerte. A la derecha hay un chip, a la izquierda hay la próxima sala y munición. La idea aquí es dejar que el robot pasa y va caminando a la izquierda. El jugador entra y corre a la derecha para recoger el chip, después se esconde detrás de la puerta. Cuando el robot hace otra vuelta, y da la espalda al jugador, el jugador puede correr hacia la entrada de la sala 2, otra vez esconderse ahí asta que el robot pasa, y después irse a la entrada de la sala 3. Por supuesto esta es la idea optimal, hay otras formas de hacerlo.
 
-# Sala 3
+### Sala 3
 Esta es la última sala, hay un muchos objetos para esconderse detrás, y dos chips. El spawner va superrápido, así que es mejor destruir el spawner antes de empezar a buscar los chips. Después, el jugador podrá salir de la última puerta del juego.
